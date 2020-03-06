@@ -12,9 +12,15 @@ The table below shows the compatibility matrix of all our legacy versions.
   <td><b>1.1.0<br/>Standalone only</b></td>
   <td><b>1.2.0<br/>Standalone only</b></td>
   <td><b>1.2.1<br/>Standalone only</b></td>
+  <td><b>2.0.0<br/>Standalone</b></td>
+  <td><b>2.1.0<br/>Standalone</b></b></td>
+  <td><b>2.2.0<br/>Standalone + Plugin</b></td>
  </tr>
  <tr>
   <td><b>3.7.x (LTS)</b></td>
+  <td>-</td>
+  <td>-</td>
+  <td>-</td>
   <td>-</td>
   <td>-</td>
   <td>-</td>
@@ -24,15 +30,24 @@ The table below shows the compatibility matrix of all our legacy versions.
   <td>-</td>
   <td>-</td>
   <td>-</td>
+  <td>-</td>
+  <td>-</td>
+  <td>-</td>
  </tr>
   <tr>
   <td><b>5.6.x (LTS)</b></td>
   <td>-</td>
   <td>-</td>
   <td>-</td>
+  <td>-</td>
+  <td>-</td>
+  <td>-</td>
  </tr>
  <tr>
   <td><b>6.7.x (LTS)</b></td>
+  <td>X</td>
+  <td>X</td>
+  <td>X</td>
   <td>X</td>
   <td>X</td>
   <td>X</td>
