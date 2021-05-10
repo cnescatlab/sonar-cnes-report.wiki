@@ -52,4 +52,13 @@ The table below shows the compatibility matrix of all our legacy versions.
   <td>X</td>
   <td>X</td>
  </tr>
+ <tr>
+  <td><b>7.9.x (LTS)</b></td>
+  <td>-</td>
+  <td>-</td>
+  <td>-</td>
+  <td>X</td>
+  <td>X</td>
+  <td>(Standalone only)</td>
+ </tr>
 </table>
