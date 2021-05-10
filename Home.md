@@ -2,6 +2,7 @@
 
 ## Note on legacy versions
 
+Starting with version 4.0.0 of the Sonar CNES Report, we don't support SonarQube versions **before** 8.9 (LTS) anymore.  
 Starting with version 3.2.0 of the Sonar CNES Report, we don't support SonarQube versions **before** 7.9 (LTS) anymore.  
   
 The table below shows the compatibility matrix of all our legacy versions.
